@@ -1,0 +1,27 @@
+[
+{
+    "Author":  "Rhythm TV",
+    "Name":  "Rhythm TV",
+    "InternalName":  "RhythmTV",
+    "AssemblyVersion":  "0.2.0.0",
+    "Punchline":  "A rhythm game on a TV inside FFXIV.",
+    "Description":  "Type /tv to open the TV, pick a song and hit the notes as they reach the line. Plays the Clone Hero songs on your PC (.chart, .mid and .sng), and Flight Path Hero songs from World of Warcraft. No songs are included.",
+    "ApplicableVersion":  "any",
+    "DalamudApiLevel":  15,
+    "LoadPriority":  0,
+    "Tags":  [
+                 "music",
+                 "rhythm",
+                 "game"
+             ],
+    "RepoUrl":  "https://github.com/xusteria-debug/RhythmTV",
+    "IconUrl":  "https://raw.githubusercontent.com/xusteria-debug/RhythmTV/main/icon.png",
+    "DownloadLinkInstall":  "https://github.com/xusteria-debug/RhythmTV/releases/download/v0.2.0.0/RhythmTV.zip",
+    "DownloadLinkUpdate":  "https://github.com/xusteria-debug/RhythmTV/releases/download/v0.2.0.0/RhythmTV.zip",
+    "DownloadLinkTesting":  "https://github.com/xusteria-debug/RhythmTV/releases/download/v0.2.0.0/RhythmTV.zip",
+    "IsHide":  false,
+    "IsTestingExclusive":  false,
+    "DownloadCount":  0,
+    "LastUpdate":  1798205854
+}
+]
