@@ -2,7 +2,7 @@
 
 A TV inside FFXIV. Type `/tv`, choose a spot and a TV drops down there. On its screen you can:
 
-- play a rhythm game with your own songs
+- play a rhythm game with your own songs, alone or together
 - watch videos from links
 - draw on a board
 - play hangman
@@ -26,11 +26,23 @@ Friends in your group see your TV and can join you at it.
 2. They type the code in their Friends box and press **Join group**, or type `/tv join CODE`.
 3. When one of you drops a TV, the others see it land. Walk up to it and press **Join**.
 
-Everyone at a TV shares the drawing board, the games and the video. In the rhythm game everyone still plays their own song for now.
+Everyone at a TV shares the drawing board, the games and the video, and can play songs together.
 
-If somebody switches windows, only their own song pauses. If the one whose TV it is crashes, loses their connection or goes elsewhere, the TV stays for as long as somebody uses it, and one of you looks after it from then on.
+### Playing a song together
 
-Only people with the plugin and your code can see your TV. Your character name, where your TV stands, what you are doing on it, your drawings and the links you open go to your group, encrypted so nobody else can read them. It all passes through a small relay on Cloudflare (the `relay` folder here), which stores nothing. Cloudflare can see the internet address you connect from, just like any website; your friends can't.
+1. Pick a song and a difficulty and press **Play together**. Everyone at the TV is asked.
+2. The others choose their own difficulty and press **Ready**. The song starts at the same moment for everyone.
+3. You each play your own notes and see everyone's score and combo live. At the end comes a table of results.
+
+- Everyone needs their own copy of the song, with the same notes. Without it you can watch the scores.
+- If somebody switches windows, only they are paused, and they drop back in where the others are. If somebody leaves or crashes, the rest play on.
+- You can join in the middle of a song, and nobody fails a song together.
+- **Just me** plays a song alone, as before.
+- All of you need version 0.4 or newer.
+
+If the one whose TV it is crashes, loses their connection or goes elsewhere, the TV stays for as long as somebody uses it, and one of you looks after it from then on.
+
+Only people with the plugin and your code can see your TV. Your character name, where your TV stands, what you are doing on it, your scores, your drawings and the links you open go to your group, encrypted so nobody else can read them. It all passes through a small relay on Cloudflare (the `relay` folder here), which stores nothing. Cloudflare can see the internet address you connect from, just like any website; your friends can't.
 
 ## Commands
 
