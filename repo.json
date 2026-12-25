@@ -5,7 +5,7 @@
     "InternalName":  "RhythmTV",
     "AssemblyVersion":  "0.4.0.0",
     "Punchline":  "A TV inside FFXIV: a rhythm game, videos, a drawing board and more.",
-    "Description":  "Type /tv, choose a spot and a TV drops down there. Play a rhythm game with your own songs, alone or together with friends, watch videos from links, draw, or play hangman and four in a row. The rhythm game plays the Clone Hero songs on your PC (.chart, .mid and .sng), and Flight Path Hero songs from World of Warcraft. No songs are included.",
+    "Description":  "Put a TV down in the game world and enjoy it with your friends. Type /tv, choose a spot and it drops down there. Play a rhythm game alone or together with live scores, watch videos from links in sync, draw on a shared board, or play hangman and four in a row.",
     "ApplicableVersion":  "any",
     "DalamudApiLevel":  15,
     "LoadPriority":  0,
