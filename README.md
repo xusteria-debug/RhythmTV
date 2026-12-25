@@ -34,11 +34,11 @@ Everyone at a TV shares the drawing board, the games and the video, and can play
 2. The others choose their own difficulty and press **Ready**. The song starts at the same moment for everyone.
 3. You each play your own notes and see everyone's score and combo live. At the end comes a table of results.
 
-- Everyone needs their own copy of the song, with the same notes. Without it you can watch the scores.
+- Everyone needs their own copy of the song. Copies from different places work together as long as the notes come at the same times. Without a copy you can watch the scores.
 - If somebody switches windows, only they are paused, and they drop back in where the others are. If somebody leaves or crashes, the rest play on.
 - You can join in the middle of a song, and nobody fails a song together.
 - **Just me** plays a song alone, as before.
-- All of you need version 0.4 or newer.
+- All of you need version 0.4 or newer. With different copies of a song, all of you need 0.5.
 
 If the one whose TV it is crashes, loses their connection or goes elsewhere, the TV stays for as long as somebody uses it, and one of you looks after it from then on.
 
@@ -72,12 +72,20 @@ Copy a link and press **Paste and open**. YouTube, Twitch, Vimeo and most other 
 
 ## Songs
 
-No songs are included. Rhythm TV plays songs you already have:
+Six songs by the Flight Path Hero Band are included. Rhythm TV also plays songs you already have:
 
 - **Clone Hero songs:** folders with `notes.chart` or `notes.mid`, and `.sng` files. Press **Choose song folder** and pick the folder you keep them in. If Clone Hero is installed, its song folder is found by itself.
 - **Flight Path Hero songs:** found by themselves in the World of Warcraft folder.
 
 Music can be `.ogg`, `.opus`, `.mp3` or `.wav`, in one file or one per instrument. The five-fret guitar part is played; songs with only drums or six-fret guitar can't be played.
+
+### The shared song list
+
+The song page has a list of the songs your group plays. **Shared list** shows all of them, and **Missing** the ones you don't have yet. The list holds titles, artists, lengths and note timing marks, never the music or the notes themselves.
+
+- Add your own copies to your song folder and press **Look again**. Songs are recognised by title and rhythm, so files and folders can have any name.
+- **Copy all missing** copies the names of the songs you still need.
+- **Export my songs** saves a list of your songs as a file. A friend opens it with **Import a pack**, and it takes the place of their list. **Original list** brings the first one back.
 
 ## Playing
 
