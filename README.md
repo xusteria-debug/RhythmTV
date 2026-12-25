@@ -1,6 +1,14 @@
 # Rhythm TV
 
-A rhythm game on a TV inside FFXIV. Type `/tv`, pick a song and hit the notes as they reach the line.
+A TV inside FFXIV. Type `/tv`, choose a spot and a TV drops down there. On its screen you can:
+
+- play a rhythm game with your own songs
+- watch videos from links
+- draw on a board
+- play hangman
+- play four in a row, against a friend or the TV
+
+Friends in your group see your TV and can join you at it.
 
 ## Install
 
@@ -11,6 +19,44 @@ A rhythm game on a TV inside FFXIV. Type `/tv`, pick a song and hit the notes as
    ```
 3. Type `/xlplugins`, search for **Rhythm TV** and install it.
 4. Type `/tv`.
+
+## With friends
+
+1. Open the TV, press **Make a group** in the Friends box and send the code to your friends.
+2. They type the code in their Friends box and press **Join group**, or type `/tv join CODE`.
+3. When one of you drops a TV, the others see it land. Walk up to it and press **Join**.
+
+Everyone at a TV shares the drawing board, the games and the video. In the rhythm game everyone still plays their own song for now.
+
+If somebody switches windows, only their own song pauses. If the one whose TV it is crashes, loses their connection or goes elsewhere, the TV stays for as long as somebody uses it, and one of you looks after it from then on.
+
+Only people with the plugin and your code can see your TV. Your character name, where your TV stands, what you are doing on it, your drawings and the links you open go to your group, encrypted so nobody else can read them. It all passes through a small relay on Cloudflare (the `relay` folder here), which stores nothing. Cloudflare can see the internet address you connect from, just like any website; your friends can't.
+
+## Commands
+
+- `/tv` lets you place the TV, opens the one next to you, or closes it
+- `/tv here` drops it right in front of you
+- `/tv pack` puts your TV away
+- `/tv window` opens it in a window instead
+- `/tv join CODE` joins a group
+
+## The TV
+
+- **Placing it:** a see-through blue TV follows your mouse. Scroll to turn it, click to drop it and right-click to cancel. It turns red when the spot is too far away.
+- **Using it:** press **Turn on** on the screen and click what you want to do. Your camera is yours: stand where you like, use first person or hide the game's menus. The house in the corner goes back to the home screen.
+- **In a window instead:** press the window button in the corner of the screen. The TV button in the window brings it back.
+
+The TV can't stand in duties or PvP; there it opens as a window.
+
+## Videos
+
+Copy a link and press **Paste and open**. YouTube, Twitch, Vimeo and most other pages with a video work, and so do links straight to a video file. Type something that is not a link to look for it on YouTube. You can click on the page with your mouse; **Fill the TV** makes the video on it as big as the screen.
+
+- Pages that need you to sign in and paid services such as Netflix don't work.
+- A TV shows one thing at a time, the same for everyone. When somebody in your group puts a video on, it plays for everyone near that TV by itself, also without joining it. It gets quieter as you walk away and stops when you are far off.
+- **Sync everyone** makes the video jump to the spot where you are, for everybody. Small differences are also made up for by themselves.
+- Each PC opens the page itself, so the site sees your visit just as in a browser. That also goes for links from friends, so only give your group code to people you trust.
+- Videos need Microsoft's WebView2, which is part of Windows 11 and most Windows 10 PCs.
 
 ## Songs
 
@@ -32,4 +78,4 @@ Music can be `.ogg`, `.opus`, `.mp3` or `.wav`, in one file or one per instrumen
 
 Third-party plugins are against FFXIV's terms of service, so use this at your own risk. This is a fan project, not connected to Square Enix, Clone Hero or Blizzard.
 
-The libraries that read sound files are listed in `LICENSES.txt` inside the plugin.
+The libraries that read sound files and show videos are listed in `LICENSES.txt` inside the plugin.
