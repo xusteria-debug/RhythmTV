@@ -68,6 +68,7 @@ Copy a link and press **Paste and open**. YouTube, Twitch, Vimeo and most other 
 - A group has one TV. While somebody has it out, `/tv` tells you whose it is, and next to it `/tv` joins it.
 - Your group shares one screen. Everyone sees the same thing, on whichever TV or window they use, and when one of you switches to something else, everybody goes along. To do something by yourself, press **Leave** in the Friends box first.
 - When somebody in your group puts a video on, it plays by itself for everyone near a TV of the group, also without joining it. It gets quieter as you walk away and stops when you are far off.
+- Most videos start by themselves. If a page wants a click first, for example on a privacy question, everyone does that on their own TV: press **Join**, then click on the page. Your video then jumps to where the others are.
 - **Sync everyone** makes the video jump to the spot where you are, for everybody. Small differences are also made up for by themselves.
 - Each PC opens the page itself, so the site sees your visit just as in a browser. That also goes for links from friends, so only give your group code to people you trust.
 - Videos need Microsoft's WebView2, which is part of Windows 11 and most Windows 10 PCs.
