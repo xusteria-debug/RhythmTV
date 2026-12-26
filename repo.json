@@ -3,7 +3,7 @@
     "Author":  "Rhythm TV",
     "Name":  "Rhythm TV",
     "InternalName":  "RhythmTV",
-    "AssemblyVersion":  "0.5.0.0",
+    "AssemblyVersion":  "0.6.0.0",
     "Punchline":  "A TV inside FFXIV: a rhythm game, videos, a drawing board and more.",
     "Description":  "Put a TV down in the game world and enjoy it with your friends. Type /tv, choose a spot and it drops down there. Play a rhythm game alone or together with live scores, watch videos from links in sync, draw on a shared board, or play hangman and four in a row.",
     "ApplicableVersion":  "any",
@@ -18,12 +18,12 @@
              ],
     "RepoUrl":  "https://github.com/xusteria-debug/RhythmTV",
     "IconUrl":  "https://raw.githubusercontent.com/xusteria-debug/RhythmTV/main/icon.png",
-    "DownloadLinkInstall":  "https://github.com/xusteria-debug/RhythmTV/releases/download/v0.5.0.0/RhythmTV.zip",
-    "DownloadLinkUpdate":  "https://github.com/xusteria-debug/RhythmTV/releases/download/v0.5.0.0/RhythmTV.zip",
-    "DownloadLinkTesting":  "https://github.com/xusteria-debug/RhythmTV/releases/download/v0.5.0.0/RhythmTV.zip",
+    "DownloadLinkInstall":  "https://github.com/xusteria-debug/RhythmTV/releases/download/v0.6.0.0/RhythmTV.zip",
+    "DownloadLinkUpdate":  "https://github.com/xusteria-debug/RhythmTV/releases/download/v0.6.0.0/RhythmTV.zip",
+    "DownloadLinkTesting":  "https://github.com/xusteria-debug/RhythmTV/releases/download/v0.6.0.0/RhythmTV.zip",
     "IsHide":  false,
     "IsTestingExclusive":  false,
     "DownloadCount":  0,
-    "LastUpdate":  1798218127
+    "LastUpdate":  1798288193
 }
 ]

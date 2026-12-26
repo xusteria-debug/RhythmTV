@@ -65,7 +65,9 @@ The TV can't stand in duties or PvP; there it opens as a window.
 Copy a link and press **Paste and open**. YouTube, Twitch, Vimeo and most other pages with a video work, and so do links straight to a video file. Type something that is not a link to look for it on YouTube. You can click on the page with your mouse; **Fill the TV** makes the video on it as big as the screen.
 
 - Pages that need you to sign in and paid services such as Netflix don't work.
-- A TV shows one thing at a time, the same for everyone. When somebody in your group puts a video on, it plays for everyone near that TV by itself, also without joining it. It gets quieter as you walk away and stops when you are far off.
+- A group has one TV. While somebody has it out, `/tv` tells you whose it is, and next to it `/tv` joins it.
+- Your group shares one screen. Everyone sees the same thing, on whichever TV or window they use, and when one of you switches to something else, everybody goes along. To do something by yourself, press **Leave** in the Friends box first.
+- When somebody in your group puts a video on, it plays by itself for everyone near a TV of the group, also without joining it. It gets quieter as you walk away and stops when you are far off.
 - **Sync everyone** makes the video jump to the spot where you are, for everybody. Small differences are also made up for by themselves.
 - Each PC opens the page itself, so the site sees your visit just as in a browser. That also goes for links from friends, so only give your group code to people you trust.
 - Videos need Microsoft's WebView2, which is part of Windows 11 and most Windows 10 PCs.
