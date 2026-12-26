@@ -62,7 +62,7 @@ The TV can't stand in duties or PvP; there it opens as a window.
 
 ## Videos
 
-Copy a link and press **Paste and open**. YouTube, Twitch, Vimeo and most other pages with a video work, and so do links straight to a video file. Type something that is not a link to look for it on YouTube. You can click on the page with your mouse; **Fill the TV** makes the video on it as big as the screen.
+Copy a link and press **Paste and open**. YouTube, Twitch, Vimeo and most other pages with a video work, and so do links straight to a video file. The TV stays on the link you gave it: buttons on the page work, but links to other videos and pages do not. **Fill the TV** makes the video on it as big as the screen.
 
 - Pages that need you to sign in and paid services such as Netflix don't work.
 - A group has one TV. While somebody has it out, `/tv` tells you whose it is, and next to it `/tv` joins it.
